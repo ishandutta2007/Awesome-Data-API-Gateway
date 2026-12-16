@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Kong Konnect](https://konghq.com)**  
-
-  Unified cloud-native API management and AI/data gateway platform featuring declarative GitOps configuration, low-latency routing, rate limiting, and enterprise developer portals.
-
-
-
-- **[Google Cloud Apigee](https://google.com)**  
-
-  Enterprise full-lifecycle API management platform offering advanced traffic shaping, monetization, OAuth/JWT security policies, and deep analytics across hybrid clouds.
-
-
-
-- **[AWS API Gateway](https://amazon.com)**  
-
-  Fully managed serverless REST, HTTP, and WebSocket API gateway integrating seamlessly with AWS Lambda, DynamoDB, IAM, and Amazon Cognito at massive scale.
-
-
-
-- **[Azure API Management](https://microsoft.com)**  
-
-  Hybrid and multi-cloud API gateway and developer portal uniting Azure data services, OpenAI endpoints, policy-based transformations, and Entra ID governance.
-
-
-
-- **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)**  
-
-  Enterprise integration and API management suite connecting legacy ERPs, databases, and SaaS applications into reusable, governed API-led data networks.
-
-
-
-- **[Hasura Data Delivery Network (DDN)](https://hasura.io)**  
-
-  Managed distributed GraphQL and semantic data API platform unifying disparate databases, warehouses, and domain subgraphs into a low-latency federated supergraph.
-
-
-
-- **[Tyk Cloud](https://tyk.io)**  
-
-  Cloud-native API management platform built on Go supporting REST, GraphQL Federation (Universal Data Graph), gRPC, and zero-trust security policies.
-
-
-
-- **[Gravitee Cloud](https://gravitee.io)**  
-
-  Event-native API management platform governing synchronous REST/GraphQL APIs alongside asynchronous Kafka, MQTT, and WebSocket data streams.
-
-
-
-- **[MongoDB Atlas API & App Services](https://mongodb.com)**  
-
-  Managed cloud data access layer exposing MongoDB collections and federated data stores via secure HTTPS endpoints, GraphQL, and fine-grained document rules.
-
-
-
-- **[DreamFactory (Commercial / Managed Cloud)](https://dreamfactory.com)**  
-
-  Automated REST API generation platform turning SQL/NoSQL databases, file stores, and SOAP services into documented, RBAC-protected REST APIs in minutes.
+| Platform | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Kong Konnect](https://konghq.com)** | Unified cloud-native API management and AI/data gateway platform featuring declarative GitOps configuration, low-latency routing, rate limiting, and enterprise developer portals. | Starts at $0 (Konnect Plus pay-as-you-go; baseline 1M requests/mo) | 30-day free trial (up to 1M requests/mo, 5 serverless gateways, 2 hybrid gateways, 30-day analytics retention) |
+| **[Google Cloud Apigee](https://google.com)** | Enterprise full-lifecycle API management platform offering advanced traffic shaping, monetization, OAuth/JWT security policies, and deep analytics across hybrid clouds. | Starts at ~$365/mo per region (Base Environment) + $20 per 1M Standard API calls | 60-day free trial evaluation organization (auto-deleted after 60 days; non-production only; GCP network egress charges may still apply) |
+| **[AWS API Gateway](https://amazon.com)** | Fully managed serverless REST, HTTP, and WebSocket API gateway integrating seamlessly with AWS Lambda, DynamoDB, IAM, and Amazon Cognito at massive scale. | Starts at $1.00 per 1M HTTP API requests ($3.50/1M for REST APIs) | 12-month free tier: 1M HTTP API calls/mo, 1M REST API calls/mo, and 1M WebSocket messages + 750,000 connection minutes/mo |
+| **[Azure API Management](https://microsoft.com)** | Hybrid and multi-cloud API gateway and developer portal uniting Azure data services, OpenAI endpoints, policy-based transformations, and Entra ID governance. | Starts at ~$48/mo (Developer tier) or pay-as-you-go (Consumption tier) | Free forever (Consumption tier): First 1M requests/mo free per Azure subscription (no VNet, no built-in cache, no SLA) |
+| **[MuleSoft Anypoint Platform (Salesforce)](https://mulesoft.com)** | Enterprise integration and API management suite connecting legacy ERPs, databases, and SaaS applications into reusable, governed API-led data networks. | Starts at $2,000/mo billed annually ($24,000/yr minimum) | 30-day free trial (full core Anypoint Platform access, no credit card required) |
+| **[Hasura Data Delivery Network (DDN)](https://hasura.io)** | Managed distributed GraphQL and semantic data API platform unifying disparate databases, warehouses, and domain subgraphs into a low-latency federated supergraph. | Starts at ~$5/active model/mo (Base plan) | Free developer tier (single developer, limited active models and 15-minute observability retention) |
+| **[Tyk Cloud](https://tyk.io)** | Cloud-native API management platform built on Go supporting REST, GraphQL Federation (Universal Data Graph), gRPC, and zero-trust security policies. | Starts at ~$600/mo (historical entry cloud package; current plans via quote) | 48-hour free trial on Tyk Cloud (full SaaS access, no hard usage limits) or 14-day self-managed trial |
+| **[Gravitee Cloud](https://gravitee.io)** | Event-native API management platform governing synchronous REST/GraphQL APIs alongside asynchronous Kafka, MQTT, and WebSocket data streams. | Starts at $2,500/mo (Planet plan: 1 prod + 1 non-prod gateway or 50M requests/mo) | 14-day free trial (full cloud/enterprise APIM features, no credit card required) |
+| **[MongoDB Atlas API & App Services](https://mongodb.com)** | Managed cloud data access layer exposing MongoDB collections and federated data stores via secure HTTPS endpoints, GraphQL, and fine-grained document rules. | Starts at ~$8–$30/mo (Flex tier) or $0.08/hr (~$55+/mo for M10 Dedicated) | Free forever (M0 tier): 512 MB storage, shared RAM/vCPU, 500 max connections, 100 ops/sec, 10 GB/period transfer, paused after 30 days of inactivity |
+| **[DreamFactory (Commercial / Managed Cloud)](https://dreamfactory.com)** | Automated REST API generation platform turning SQL/NoSQL databases, file stores, and SOAP services into documented, RBAC-protected REST APIs in minutes. | Starts at $1,500/mo billed annually (DF Linux Lite, 1 connector) | 30-day free trial (fully unlocked Docker on-prem/offline) + free forever Apache-2.0 Open Source edition (basic connectors, community support) |
 
 
 
