@@ -59,7 +59,7 @@ This repository tracks the leading **SaaS platforms** and **open-source GitHub p
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 - **[Supabase](https://github.com/supabase/supabase)** <a href="https://github.com/supabase/supabase/stargazers"><img src="https://img.shields.io/github/stars/supabase/supabase?style=social&color=white" alt="Stars"/></a>  
   Open-source Firebase alternative combining PostgreSQL, PostgREST instant data APIs, Kong API Gateway, Realtime WebSockets, and row-level security out of the box.
