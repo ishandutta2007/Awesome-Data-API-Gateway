@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360" role="img" aria-label="Awesome Data API Gateway Banner">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#11192e"/>
+      <stop offset="100%" stop-color="#0b1224"/>
+    </linearGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="50%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="orb-1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#3b82f6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb-2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="360" rx="16" fill="url(#bg-grad)"/>
+  <rect width="1200" height="360" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs -->
+  <circle cx="220" cy="100" r="180" fill="url(#orb-1)">
+    <animate attributeName="cx" values="220;280;220" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="100;140;100" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="260" r="200" fill="url(#orb-2)">
+    <animate attributeName="cx" values="980;920;980" dur="12s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="260;210;260" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Data Flow Lines (Background) -->
+  <g stroke-width="2" fill="none" opacity="0.55">
+    <path d="M 60 285 Q 300 245 600 285 T 1140 285" stroke="#38bdf8" stroke-dasharray="8 8">
+      <animate attributeName="stroke-dashoffset" from="0" to="-64" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 305 Q 350 335 650 295 T 1140 305" stroke="#8b5cf6" stroke-dasharray="6 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="64" dur="4s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Foreground Layer: Title, Subtitle & Feature Pills (Guaranteed on top) -->
+  <g transform="translate(600, 125)" text-anchor="middle">
+    <text y="0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" fill="url(#title-grad)" letter-spacing="-0.5">
+      Awesome Data API Gateway
+    </text>
+    <text y="42" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="500" fill="#cbd5e1">
+      Cloud API Gateways • Instant DB-to-REST/GraphQL • Federation Supergraphs • Edge Governance
+    </text>
+  </g>
+
+  <!-- Foreground Feature Pills -->
+  <g transform="translate(600, 225)" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(-315, 0)">
+      <rect x="-70" y="-16" width="140" height="32" rx="16" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2"/>
+      <text y="5" fill="#7dd3fc">REST &amp; GraphQL</text>
+    </g>
+    <g transform="translate(-105, 0)">
+      <rect x="-70" y="-16" width="140" height="32" rx="16" fill="#0f172a" stroke="#818cf8" stroke-width="1.2"/>
+      <text y="5" fill="#c4b5fd">RBAC &amp; Security</text>
+    </g>
+    <g transform="translate(105, 0)">
+      <rect x="-70" y="-16" width="140" height="32" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.2"/>
+      <text y="5" fill="#6ee7b7">Federation</text>
+    </g>
+    <g transform="translate(315, 0)">
+      <rect x="-70" y="-16" width="140" height="32" rx="16" fill="#0f172a" stroke="#f472b6" stroke-width="1.2"/>
+      <text y="5" fill="#f9a8d4">Edge Caching</text>
+    </g>
+  </g>
+</svg>
